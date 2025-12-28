@@ -1,0 +1,14 @@
+PROD SETUP (no test DB inside)
+
+1) Copy .env.example -> .env and set BOT_TOKEN, ADMIN_IDS, etc.
+2) Run:
+   python -m venv .venv
+   .\.venv\Scripts\activate   (Windows)
+   pip install -r requirements.txt
+   python -m app.main
+
+Notes:
+- Database file is created automatically on first start (data/bot.sqlite3).
+- If you see old test name in reports, delete data/bot.sqlite3 and restart to re-register.
+- On Linux server you can keep bot running after SSH logout with:
+  nohup python -m app.main > bot.log 2>&1 &

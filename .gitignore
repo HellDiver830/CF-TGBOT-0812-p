@@ -1,0 +1,23 @@
+# env
+.env
+*.env
+
+# venv
+venv/
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# runtime data
+data/*.db
+data/*.sqlite
+data/*.xlsx
+data/uploads/
+logs/
+# Local runtime artifacts
+data/*.sqlite3
+*.sqlite3
+.env.*
+*.log

@@ -1,0 +1,20 @@
+cities:
+  - name: "Санкт-Петербург"
+    timezone: "Europe/Moscow"
+    points:
+      - name: "Торговая точка А"
+        group: 1
+        open_deadline: "11:00"
+        close_deadline: "22:00"
+      - name: "Торговая точка Б"
+        group: 1
+        open_deadline: "11:00"
+        close_deadline: "22:00"
+
+  - name: "Алматы"
+    timezone: "Asia/Almaty"
+    points:
+      - name: "Торговая точка 1"
+        group: 2
+        open_deadline: "10:30"
+        close_deadline: "21:30"

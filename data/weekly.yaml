@@ -1,0 +1,10 @@
+steps:
+  - key: "week_start"
+    question: "Введите дату начала недели (ДД.ММ.ГГГГ)"
+    type: "date"
+  - key: "main_result"
+    question: "Главный результат недели (текст)"
+    type: "text"
+  - key: "issues"
+    question: "Проблемы/блокеры (текст)"
+    type: "text"
